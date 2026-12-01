@@ -13,7 +13,7 @@
 	},
 	"packageManager": "bun@1.4.4",
 	"dependencies": {
-		"@formkit/auto-animate": "^0.10.2",
+		"@formkit/auto-animate": "^0.11.0",
 		"@iconify-json/fluent": "^1.2.61",
 		"@iconify-json/heroicons": "^1.2.3",
 		"@nuxt/eslint": "^1.17.0",

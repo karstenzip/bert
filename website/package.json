@@ -17,14 +17,14 @@
 		"@iconify-json/fluent": "^1.2.61",
 		"@iconify-json/heroicons": "^1.2.3",
 		"@nuxt/eslint": "^1.17.0",
-		"@nuxt/ui": "^4.12.0",
+		"@nuxt/ui": "^4.13.1",
 		"@nuxtjs/supabase": "^2.1.0",
 		"discord-api-types": "0.38.59",
-		"nuxt": "^4.6.4",
+		"nuxt": "^4.7.0",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@nuxt/devtools": "4.1.0",
+		"@nuxt/devtools": "4.2.2",
 		"eslint": "^10.14.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-prettier": "^5.5.7",

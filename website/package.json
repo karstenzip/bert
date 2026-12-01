@@ -32,7 +32,7 @@
 		"prettier-plugin-organize-imports": "^4.3.0",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"sass": "^1.108.2",
-		"supabase": "^3.1.0",
+		"supabase": "^3.4.0",
 		"typescript": "^6.0.3",
 		"vue-tsc": "^3.3.14"
 	},

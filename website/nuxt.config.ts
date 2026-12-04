@@ -1,3 +1,5 @@
+import * as z from "zod"
+
 export default defineNuxtConfig({
 	modules: [
 		"@nuxtjs/supabase",
@@ -7,7 +9,7 @@ export default defineNuxtConfig({
 	],
 	runtimeConfig: {
 		discord: {
-			botToken: ""
+			botToken: z.string()
 		}
 	},
 	supabase: {

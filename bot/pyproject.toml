@@ -4,11 +4,11 @@ version = "4.2.0"
 requires-python = ">=3.14"
 dependencies = [
     "art>=6.5",
-    "cachetools>=8.0.0",
+    "cachetools>=8.0.5",
     "coloredlogs>=15.0.1",
     "emoji>=2.16.0",
     "feedparser>=6.0.14",
-    "ollama>=0.6.3",
+    "ollama>=0.6.5",
     "py-cord[voice]>=2.8.1",
     "pynacl>=1.6.2",
     "python-dotenv>=1.2.4",
@@ -19,8 +19,8 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ruff>=0.17.5",
-    "ty>=0.0.101",
+    "ruff>=0.17.6",
+    "ty>=1.1.0",
 ]
 
 [tool.uv]
